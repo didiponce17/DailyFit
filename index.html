@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan Nutricional — Diana & Lucía</title>
+  <meta name="description" content="Seguimiento diario del plan nutricional, hidratación y hábitos para Diana y Lucía." />
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Encabezado -->
+  <header class="app-header text-white">
+    <div class="container py-4">
+      <h1 class="h3 mb-1">🥗 Plan Nutricional Compartido</h1>
+      <p class="mb-0 opacity-75">Diana &amp; Lucía · Reducir grasa, ganar músculo y crear hábitos, sin presión.</p>
+    </div>
+  </header>
+
+  <!-- Barra de fecha -->
+  <div class="bg-white border-bottom sticky-top shadow-sm">
+    <div class="container py-2 d-flex flex-wrap align-items-center gap-2">
+      <label class="fw-semibold me-1">📅 Día:</label>
+      <input type="date" id="fecha-selector" class="form-control form-control-sm" style="max-width:170px" />
+      <button id="btn-hoy" class="btn btn-sm btn-outline-primary">Hoy</button>
+      <span id="fecha-label" class="ms-auto text-muted small"></span>
+    </div>
+  </div>
+
+  <div class="container my-4">
+    <!-- Navegación por pestañas -->
+    <ul class="nav nav-pills flex-wrap gap-2 mb-4" id="tabs" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pane-inicio" type="button">🏠 Inicio</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-pacientes" type="button">👥 Pacientes</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-menu" type="button">🍽️ Menú</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-recetas" type="button">📖 Recetas</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-ejercicio" type="button">💪 Ejercicio</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-agua" type="button">💧 Agua</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-suplementos" type="button">💊 Suplementos</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-alarmas" type="button">⏰ Alarmas</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-calendario" type="button">🗓️ Calendario</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-coach" type="button">💬 Coach</button></li>
+    </ul>
+
+    <!-- Contenido de pestañas -->
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="pane-inicio"><div id="tab-inicio"></div></div>
+      <div class="tab-pane fade" id="pane-pacientes"><div id="tab-pacientes"></div></div>
+      <div class="tab-pane fade" id="pane-menu"><div id="tab-menu"></div></div>
+      <div class="tab-pane fade" id="pane-recetas"><div id="tab-recetas"></div></div>
+      <div class="tab-pane fade" id="pane-ejercicio"><div id="tab-ejercicio"></div></div>
+      <div class="tab-pane fade" id="pane-agua"><div id="tab-agua"></div></div>
+      <div class="tab-pane fade" id="pane-suplementos"><div id="tab-suplementos"></div></div>
+      <div class="tab-pane fade" id="pane-alarmas"><div id="tab-alarmas"></div></div>
+      <div class="tab-pane fade" id="pane-calendario"><div id="tab-calendario"></div></div>
+      <div class="tab-pane fade" id="pane-coach"><div id="tab-coach"></div></div>
+    </div>
+  </div>
+
+  <footer class="text-center text-muted small py-4 border-top">
+    <div class="container">
+      Basado en los planes de la Dra. Karla Solís Mora (CPN 465-10) y las mediciones Unique Health.<br>
+      Esta app es una herramienta de seguimiento personal, no sustituye el criterio profesional.
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Datos y lógica (orden importante) -->
+  <script src="js/data.js"></script>
+  <script src="js/menus.js"></script>
+  <script src="js/recipes.js"></script>
+  <script src="js/recipebook.js"></script>
+  <script src="js/nutrition.js"></script>
+  <script src="js/water.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/supplements.js"></script>
+  <script src="js/workouts.js"></script>
+  <script src="js/exercise-extra.js"></script>
+  <script src="js/strength.js"></script>
+  <script src="js/alarms.js"></script>
+  <script src="js/coach.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/calories.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
